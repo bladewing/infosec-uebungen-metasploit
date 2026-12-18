@@ -1,5 +1,7 @@
 # Informationssicherheit: Übung Metasploitable
 
+> **Lab-Cloud (ab Wintersemester 2026/27):** In der Lab-Cloud der HTW Dresden arbeiten Sie mit den Maschinen `mallory` (Kali) und `victim` (Metasploitable 2) Ihres Pods; die Anleitung steht in OPAL (Labor 06). `lab06-alice.py` spielt dort die Administratorin `alice`, die sich jede Minute per Telnet auf `victim` anmeldet. Die folgende Vagrant-Anleitung gilt nur für die Arbeit auf dem eigenen Rechner.
+
 Laden Sie das Vagrantfile von GitHub herunter und starten Sie die Maschinen.
 
 ```console
